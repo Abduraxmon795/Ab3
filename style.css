@@ -1,0 +1,192 @@
+/* General settings */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    background-color: #0d0d0d;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    background-image: url('https://example.com/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+}
+
+/* Header Section */
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.logo img {
+    width: 50px;
+}
+
+.header-buttons {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.play-btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 5px 5px 10px white;
+}
+.play-btn:hover{
+    background-color: #ffca2c;
+}
+
+.monthly-players {
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+.language-select {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+/* Best Players Section */
+.players-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.title-box {
+    background-color: #ffc107;
+    color: black;
+    padding: 10px 25px;
+    border-radius: 25px;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.5); /* Yellow glow */
+}
+
+.players-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.player-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 0 15px rgba(255, 193, 7, 0.5); /* Yellow glow on cards */
+    border: 4px solid #ffc107;
+    border-radius: 5px;
+    padding-bottom: 20px;
+}
+
+.player-card img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.player-name {
+    background-color: #333;
+    color: #ffc107;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-top: -20px;
+    z-index: 10;
+    font-weight: bold;
+}
+
+/* Information Section */
+.info-section {
+    width: 80%;
+    margin-top: 80px;
+    color: white;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 30px;
+    color: #ffc107;
+}
+
+.info-content-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-card {
+    background-color: #1a1a1a;
+    padding: 20px;
+    border-radius: 10px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+}
+
+.info-card img {
+    width: 300px;
+    border-radius: 5px;
+}
+
+.info-card-top .info-text {
+    text-align: left;
+}
+
+.read-more-btn {
+    background-color: #ffc107;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+    box-shadow: 5px 5px 10px white;
+}
+
+.read-more-btn:hover {
+    background-color: #ccff00;
+}
+
+.info-card-bottoms {
+    display: flex;
+    gap: 20px;
+}
+
+.info-card-left {
+    flex: 1;
+}
+
+.info-card-right {
+    flex: 1;
+}
